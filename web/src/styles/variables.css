@@ -1,0 +1,14 @@
+:root {
+  --color-primary: #6366f1;
+  --color-primary-light: #8b5cf6;
+  --color-agent: #f59e0b;
+  --color-agent-light: #d97706;
+  --color-bg: #f0f2f5;
+  --color-sidebar: #1a1a1e;
+  --color-sidebar-hover: rgba(255, 255, 255, 0.05);
+  --color-sidebar-active: rgba(255, 255, 255, 0.08);
+  --color-text-primary: #1f2937;
+  --color-text-secondary: #6b7280;
+  --color-text-sidebar: #a1a1aa;
+  --color-text-sidebar-active: #f4f4f5;
+}
